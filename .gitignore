@@ -1,0 +1,10 @@
+*.dll
+*.exe
+*.traineddata
+*.ttf
+*.nvda-addon
+*.zip
+*.log
+*.ovl
+__pycache__/
+*.pyc

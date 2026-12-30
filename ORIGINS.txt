@@ -1,0 +1,4 @@
+d80b94108474758af3f87d37637bce2702078a89751082d5498eac75d6ddaae1  https://www.azslow.com/index.php?action=downloads;sa=downfile&id=106
+fbc57203a6221e6554bf38715ce273e506db57dc57de087b6d5f73bf390dc830  https://azslow.com/index.php?action=downloads;sa=downfile&id=105
+bee9e3434bd94fd65387d9be28cd467a41f61b1275383b55b0f59a1331270ae4  https://github.com/tesseract-ocr/tesseract/releases/download/5.5.3/tesseract-ocr-w64-setup-5.5.3.20260724.exe
+c898d96177574a8a7238564a1e799d8ddfed5a3d2ea005510305f9ad466a6f59  https://deb.debian.org/debian/pool/main/g/gcc-mingw-w64/gcc-mingw-w64-x86-64-posix-runtime_14.2.0-19+27+b1_amd64.deb

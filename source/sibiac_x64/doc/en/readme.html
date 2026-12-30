@@ -1,0 +1,81 @@
+<!doctype html><!-- Modified by Wengweng Chen, 2026-12-30. --><html lang="en"><meta charset="utf-8"><title>SIBIACT user guide</title><body>
+<h1>SIBIACT user guide</h1>
+<nav><a href="../en/readme.html" lang="en">English</a> · <a href="../zh_TW/readme.html" lang="zh-TW">繁體中文</a> · <a href="../en/upstream.html" lang="en">Original documentation</a></nav>
+<p>Original author Alexey Zhelezov (AZ). Community extensions and music workflows by Wengweng Chen, with implementation assistance from OpenAI Codex. Community beta. Back up before updating.</p>
+<p>Other historical overlays include Addictive Keys, GTune, Guitar Rig 5, Absynth, EZmix 2, X-Touch and standalone Melodyne. See the upstream notes for historical coverage.</p>
+<h2>Installation and recovery</h2>
+<p>Use Windows x64, 64-bit NVDA and REAPER. The preceding build with the same Python code loaded in a clean NVDA 2026.3.1 portable profile. Other versions need testing. Back up your NVDA settings and both original packages. Practice on a disposable project copy.</p>
+<p>Install sibiac_ocr_x64 first and sibiac_x64 second. Restart NVDA as prompted and check that both are enabled in the installed list in the Add-on Store. Back up existing versions before replacing them. Avoid duplicate copies. This edition omits Auto Overlay and needs no local AI. Legacy OCR and the OCR 5 runtime in the main package serve different functions.</p>
+<p>If startup fails, press Windows+R and run nvda -r --disable-addons for an installed copy. For portable NVDA substitute the full path to that copy of nvda.exe. Disable or remove the affected version, restore the previous pair and restart normally. Keep your user configuration.</p>
+<h2>Find the plug-in</h2>
+<p>Select the VST3 effect in the REAPER FX chain. Tab into its editor or open a floating FX window. Hearing REAPER preset or parameter buttons means focus is still in the host. Keep the editor fully visible and unobstructed. Tab and Shift+Tab move through controls. Listen for a name before using arrows or Enter.</p>
+<h2>Addictive Drums 2</h2>
+<p>These instructions describe the redesigned interface. On a page tab use Left and Right to switch between Explore, Kit, Edit, FX and Beats. At Sections use Left and Right to choose a section and Tab to enter it. Older layouts and other sizes may offer different controls.</p>
+<p>Choose a sound. Tab to Preset and press Enter. Tab to Preset collections or the pack list, use Up and Down, then Tab to Preset results. Browse with Up and Down and press Enter to select. Some lists load a sound as you move. After a scroll announcement check the row name again. Check Current preset where available, then use OK or Cancel. Cancel may leave earlier changes in place.</p>
+<p>Adjust a channel. Go to Edit. At Edit page section select Mixer levels with Left or Right. Tab to Kick level or Snare level and adjust with Up and Down. In supported wide layouts Tab to the same channel’s pan and adjust with Up and Down. If the value cannot be read, listen before making another change.</p>
+<p>Kit and effects. In Edit, Kit piece and sound controls contains individual instruments. In Mixer channel and inserts use Up and Down on Mixer channel and press Enter to activate it. Mixer switches and routing includes mute and solo where available. In Kit, Separate outputs presents routing choices. Enter opens the menu. Use Up and Down and verify the destination before applying it. Route All Channels affects multiple channels. Check REAPER output routing first.</p>
+<p>Some Explore features have only been checked at a plug-in client size of 1266 × 728. Menus, first-run tours, MIDI Mapping and native dialogs can vary by version. When Windows takes focus use native Tab, Enter and Esc.</p>
+<h2>Melodyne VST3</h2>
+<p>Finish analyzing the audio and confirm that the vocal plays. Tab to Editor. Use Left or Right to select a note (blob). Control+B reports whether the note was found. It does not announce its pitch. Page Up and Page Down navigate measures. Space starts or stops playback. Following tries to select a nearby note. Gaps, a different track, scrolling or zoom changes may prevent a match.</p>
+<p>Pitch. Press F2 for Pitch, reselect with Left or Right and press F8 once to lock audition. Adjust with Up and Down or fine-tune with Alt+Up and Alt+Down. Press F8 again or Esc to release. Some playback commands are blocked while locked. Release first and use Space to check the phrase. Synthesized audition pitch can differ from the recorded voice.</p>
+<p>Other tools. Press F2 twice quickly for Pitch modulation or three times for Pitch drift. In either subtool, F8 returns to Pitch to adjust the selected note. Shift+F8 returns to Pitch for precision splitting. Release the keys and wait for the switch. F3 selects Formant and F4 selects Amplitude. For formants or volume choose the primary tool, reselect the note and press F8. Switching tools can release the lock. Check the announcement before editing.</p>
+<p>Timing. Press F5 once for Time, select with Left or Right and press F8. The whole note is selected initially. Shift+Left chooses the start, Shift+Right the end and Shift+Up or Shift+Down the whole note. Move with Alt+Left or Alt+Right. Connected notes can affect their neighbors. Steps use screen pixels and have no fixed duration.</p>
+<p>Press F5 three times quickly for Attack speed. Check the tool and percentage, select the note, lock with F8 and adjust with Alt+Left or Alt+Right. These commands perform a vertical drag. The double-press Time handle tool does not support the same lock.</p>
+<p>Precision splitting. Select Pitch and a note. Press Shift+F8. Hold Alt and use Left or Right to scrub. Release Alt to finish dragging. Press S to split at the intended point. Esc cancels a pending action. If near a boundary or the position is unconfirmed, reselect the note. If a split result is unconfirmed the split may already have occurred. Check with Left and Right before repeating S.</p>
+<p>Move a separator. In precision mode use Shift+Alt+Left or Shift+Alt+Right to choose the existing separator on that side. Release the keys, listen for the side and scrub to a new point with Alt+Left or Alt+Right. Release Alt and press S to move the separator. This changes where notes are divided. Use Time to shift a whole note in rhythm. F6 selects the native separation tool.</p>
+<h2>Customization and troubleshooting</h2>
+<p>Open Input Gestures in NVDA Preferences and search for SIBIACT Melodyne. Categories are globally visible. Commands run in the relevant Melodyne editor context. Other add-ons can claim the same keys. The table shows defaults even after reassignment. Use a single key or an Alt combination for scrubbing. Slashes separate alternatives.</p>
+<p>If a command fails, release audition, dismiss menus, check focus and the active tool, then reselect with Left or Right. Avoid switching windows during a drag. Restart NVDA after installation or language changes. Custom prompts follow NVDA in Traditional Chinese or English. Native labels and OCR retain their original text.</p>
+<h2>Diagnostic files and privacy</h2>
+<p>Off by default. In NVDA Settings open SIBIACT Melodyne, enable Save Melodyne diagnostics and choose Apply or OK. Reproduce once. Return to the panel and choose Open diagnostics folder. Alternatively press Windows+R and enter %LOCALAPPDATA%\SIBIACT\Diagnostics.</p>
+<p>Use follow for playback tracking, pause for pauses, cut-failures for splits, location-failures for positioning and cycle-diagnostic for audition. Files can contain the whole plug-in window, notes, timestamps and action details. Disabling keeps old files and previously queued writes may finish. You can delete the diagnostic files when no longer needed. No automatic upload. NVDA manages its own logs separately.</p>
+<p>Report both package versions, NVDA and plug-in versions, display scaling, steps, expected result and actual speech. Review and redact private material before sharing. Keep projects, vocals, full logs and unreviewed archives out of public reports.</p>
+<h2>Default Melodyne gestures</h2>
+<p></p>
+<h3>SIBIACT Melodyne — Note editing</h3><ul>
+<li><strong>shift+leftArrow</strong> — Select note start while the Time tool is locked</li>
+<li><strong>shift+rightArrow</strong> — Select note end while the Time tool is locked</li>
+<li><strong>shift+upArrow / shift+downArrow</strong> — Select the whole note while the Time tool is locked</li>
+<li><strong>f8</strong> — Lock or release looped note audition</li>
+<li><strong>upArrow</strong> — Adjust the locked tool upward</li>
+<li><strong>downArrow</strong> — Adjust the locked tool downward</li>
+<li><strong>alt+upArrow</strong> — Fine-tune the locked tool upward</li>
+<li><strong>alt+downArrow</strong> — Fine-tune the locked tool downward</li>
+<li><strong>= / equals / alt+= / alt+equals</strong> — Increase drag speed</li>
+<li><strong>- / minus / alt+- / alt+minus</strong> — Decrease drag speed</li>
+<li><strong>numpadAdd / numpadPlus / numLock+numpadPlus</strong> — Increase drag speed with the numeric keypad</li>
+<li><strong>numpadSubtract / numpadMinus / numLock+numpadMinus</strong> — Decrease drag speed with the numeric keypad</li>
+<li><strong>leftArrow</strong> — Select previous note and track its position</li>
+<li><strong>rightArrow</strong> — Select next note and track its position</li>
+</ul>
+<h3>SIBIACT Melodyne — Precision splitting</h3><ul>
+<li><strong>shift+alt+leftArrow</strong> — Select left separator, scrub, then press S to move it</li>
+<li><strong>shift+alt+rightArrow</strong> — Select right separator, scrub, then press S to move it</li>
+<li><strong>shift+f8</strong> — Enter or exit precision split mode</li>
+<li><strong>alt+leftArrow</strong> — Scrub left with a single key or an Alt combination</li>
+<li><strong>alt+rightArrow</strong> — Scrub right with a single key or an Alt combination</li>
+<li><strong>s</strong> — Split at the locked audition position</li>
+<li><strong>escape</strong> — Cancel the split or release audition</li>
+</ul>
+<h3>SIBIACT Melodyne — Playback and navigation</h3><ul>
+<li><strong>space</strong> — Play or stop from the selected note or current position</li>
+<li><strong>control+space</strong> — Play or stop in REAPER and move the edit cursor</li>
+<li><strong>alt+space</strong> — Locate playback position</li>
+<li><strong>control+f8</strong> — Create a time selection for the selected notes</li>
+<li><strong>Unassigned</strong> — Toggle looping the selected notes</li>
+<li><strong>w</strong> — Go to project start</li>
+<li><strong>pageUp</strong> — Go to previous measure and follow the note</li>
+<li><strong>pageDown</strong> — Go to next measure and follow the note</li>
+</ul>
+<h3>SIBIACT Melodyne — Tools and information</h3><ul>
+<li><strong>Unassigned</strong> — Save Melodyne positioning diagnostics manually</li>
+<li><strong>f1</strong> — Switch main tool and track its state</li>
+<li><strong>f2</strong> — Switch pitch tool and announce it</li>
+<li><strong>f3</strong> — Switch formant tool and announce it</li>
+<li><strong>f4</strong> — Switch amplitude tool and announce it</li>
+<li><strong>f5</strong> — Switch time tool and announce it</li>
+<li><strong>f6</strong> — Switch separation tool and announce it</li>
+<li><strong>control+b</strong> — Check whether the selected note was found</li>
+<li><strong>control+shift+p</strong> — Check pitch inspector position</li>
+</ul>
+</body></html>
